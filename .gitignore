@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Secrets (credentials live in the macOS Keychain, never on disk —
+# but ignore any local key material just in case)
+*.p8
+*.mobileprovision
+
+# Personal backdrop portraits — kept locally, not redistributed.
+# The War Room / Board Room fall back to a plain backdrop without them.
+Helm/Resources/*.jpg
+/images/
